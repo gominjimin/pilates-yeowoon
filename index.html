@@ -204,7 +204,7 @@ footer{padding-top:28px;padding-bottom:48px;color:var(--soft);font-size:.9rem}
   <h1><span>포항 신경계필라테스</span>필라테스여운</h1>
   <p>필라테스여운은 포항시 남구 냉천로에 있는 신경계필라테스 스튜디오입니다. 12년차 원장이 1:1로 수업하고, 차명상과 소마움직임, 엘라스코, 바다필라테스를 함께 운영합니다.</p>
   <div class="cta">
-    <a href="#contact">카카오톡으로 문의</a>
+    <a class="kakao" href="https://qr.kakao.com/talk/rSvCd40furJX.RIGqj1fiOcn0OU-">카카오톡으로 문의</a>
     <a href="tel:+821053584254">전화</a>
     <a href="https://map.naver.com/p/entry/place/1614376656">네이버 지도</a>
   </div>
@@ -274,7 +274,7 @@ footer{padding-top:28px;padding-bottom:48px;color:var(--soft);font-size:.9rem}
   <h3>비용은 얼마인가요?</h3>
   <p>평일 1:1 수업은 1회 체험 110,000원, 3회 체험 198,000원, 10회 990,000원입니다.</p>
   <h3>상담은 어떻게 받나요?</h3>
-  <p>상담은 유료로 진행합니다. 카카오톡에서 아이디 gomin_jimin을 친구로 추가한 뒤 문의해 주세요.</p>
+  <p>상담은 유료로 진행합니다. 휴대폰에서 <a class="kakao" href="https://qr.kakao.com/talk/rSvCd40furJX.RIGqj1fiOcn0OU-">카카오톡으로 문의</a>하거나, 카카오톡에서 아이디 gomin_jimin을 친구로 추가한 뒤 문의해 주세요.</p>
   <h3>통증이 있는데 수업을 받아도 되나요?</h3>
   <p>필라테스여운은 의료기관이 아니며 진단이나 치료를 하지 않습니다. 통증이 심하거나 치료 중이라면 먼저 의료진과 상의한 뒤 문의해 주세요.</p>
 </section>
@@ -286,7 +286,7 @@ footer{padding-top:28px;padding-bottom:48px;color:var(--soft);font-size:.9rem}
     <dt>영업시간</dt><dd>오전 9시 ~ 오후 10시</dd>
     <dt>주차</dt><dd>포항직업전문학교 주차장 이용 가능</dd>
     <dt>전화</dt><dd><a href="tel:+821053584254">010-5358-4254</a></dd>
-    <dt id="contact">카카오톡</dt><dd>아이디 <strong>gomin_jimin</strong> <button type="button" id="copy">아이디 복사</button><br><small>카카오톡 친구 추가에서 아이디로 검색해 주세요.</small></dd>
+    <dt id="contact">카카오톡</dt><dd>아이디 <strong>gomin_jimin</strong> <button type="button" id="copy">아이디 복사</button><br><small>휴대폰에서는 <a href="https://qr.kakao.com/talk/rSvCd40furJX.RIGqj1fiOcn0OU-">카카오톡 프로필 열기</a>를 누르고, 컴퓨터에서는 카카오톡 친구 추가에서 아이디로 검색해 주세요.</small></dd>
     <dt>지도</dt><dd><a href="https://map.naver.com/p/entry/place/1614376656">네이버 지도에서 보기</a></dd>
   </dl>
 </section>
@@ -298,6 +298,10 @@ footer{padding-top:28px;padding-bottom:48px;color:var(--soft);font-size:.9rem}
 <footer>필라테스여운 · 경북 포항시 남구 냉천로 58 포항직업전문학교 1층 후문<br>
 <a href="https://www.instagram.com/pilates_yeowoon_official/">인스타그램</a> · <a href="https://blog.naver.com/pilates_yeowoon">블로그</a> · <a href="https://www.youtube.com/@gomin_jimin">유튜브</a></footer>
 <script>
+// 컴퓨터에서는 프로필 링크가 열리지 않아 아이디 안내로 이동
+if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)&&!(navigator.maxTouchPoints>1)){
+  document.querySelectorAll('a.kakao').forEach(function(a){a.href='#contact'});
+}
 document.getElementById('copy').addEventListener('click',function(){
   var b=this;
   function done(t){b.textContent=t;setTimeout(function(){b.textContent='아이디 복사'},2000)}
